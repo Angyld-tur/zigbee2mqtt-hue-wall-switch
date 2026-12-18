@@ -1,0 +1,4 @@
+node_modules/
+# own mapping and notes, not published
+local/
+upstream/

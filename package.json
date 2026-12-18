@@ -1,0 +1,17 @@
+{
+  "name": "zigbee2mqtt-hue-wall-switch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zigbee2MQTT external extension that switches and dims lights from Philips Hue wall switch modules without direct bindings",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Angyld-tur/zigbee2mqtt-hue-wall-switch.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
